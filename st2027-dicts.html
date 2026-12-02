@@ -107,7 +107,7 @@ Following an established pipeline (<a href="https://arxiv.org/pdf/2606.09435">Se
 <strong>Input:</strong> a) pdf (scanned or native) of the dictionary pages which should be digitized, b) pdf (scan or native) of the introductory pages of the dictionary<br/>
 <strong>Output:</strong> plain text, formatted with layout and markup<br/>
 	
-<strong>Evaluation Metrics:</strong> WER, CER, Read Order Edit, Markup F1 <br/>
+<strong>Evaluation Metrics:</strong> GCER (grapheme CER), WER, Markup F1, ReadOrderError (<a href="https://github.com/sigtyp/ST2027/blob/main/METRICS.md">definitions</a>) <br/>
 
 <strong>Baselines:</strong> Mathpix, PaddleOCR, Tesseract
 
@@ -121,7 +121,7 @@ Following an established pipeline (<a href="https://arxiv.org/pdf/2606.09435">Se
 <strong>Input:</strong> plain text file preserving layout and markup<br/>
 <strong>Output:</strong> plain text file, with MDF layout <br/>
 	
-<strong>Evaluation metrics:</strong> Entry F1 (Entry Detection Accuracy), Field Assignment F1 (Assigning tags/labels), ReadOrderEdit <br/>
+<strong>Evaluation metrics:</strong> Entry F1 (Entry Detection Accuracy), MDF Fields F1 (Assigning tags/labels), ReadOrderError (<a href="https://github.com/sigtyp/ST2027/blob/main/METRICS.md">definitions</a>) <br/>
 
 <strong>Baselines:</strong> a RoBERTa-based sequence labelling model
 </p>
